@@ -1,0 +1,40 @@
+{
+  "name": "smart-dropdown",
+  "version": "1.0.0",
+  "description": "React Native wrapper for react-native-element-dropdown: optional auto open-up/open-down placement from viewport space, clear button, error styling, and a reusable placement helper.",
+  "license": "Apache-2.0",
+  "author": "Rahul Sharma",
+  "main": "lib/index.js",
+  "react-native": "lib/index.js",
+  "files": [
+    "lib"
+  ],
+  "keywords": [
+    "react-native",
+    "dropdown",
+    "select",
+    "picker",
+    "placement",
+    "react-native-element-dropdown"
+  ],
+  "scripts": {
+    "build": "babel src --out-dir lib --copy-files",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.71.0"
+  },
+  "dependencies": {
+    "react-native-element-dropdown": "^2.12.4"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.26.4",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/preset-react": "^7.26.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
