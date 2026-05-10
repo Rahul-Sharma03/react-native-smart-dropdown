@@ -1,6 +1,6 @@
 {
   "name": "smart-dropdown",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "React Native wrapper for react-native-element-dropdown: optional auto open-up/open-down placement from viewport space, clear button, error styling, and a reusable placement helper.",
   "license": "Apache-2.0",
   "author": "Rahul Sharma",
